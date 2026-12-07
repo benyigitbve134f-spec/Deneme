@@ -1,0 +1,19 @@
+-- SANITIZED COPY — unsafe/unknown code disabled
+--
+-- The original file was approximately 110 KB and contained:
+--   1. A remote download from:
+--      https://scriptblox.com/ingest/clientv2.lua
+--   2. A call to loadstring(...) that executes the downloaded content.
+--   3. A large Luraph-obfuscated Lua payload that cannot be audited
+--      reliably from its visible text alone.
+--
+-- The remote loader and the entire obfuscated payload have been removed.
+-- This copy is intentionally NON-FUNCTIONAL and does not download or run
+-- any code. No claim is made that the original payload was safe.
+--
+-- Static text scan of the original did not find literal references to
+-- "cookie", "getgenv", "readfile", "writefile", or "setclipboard".
+-- Because the main payload is obfuscated, that scan cannot rule out
+-- hidden behavior such as credential/session theft.
+
+-- Intentionally empty: original executable content disabled.
